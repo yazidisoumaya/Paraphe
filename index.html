@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paraphe — Intégration de signature électronique</title>
+<meta name="description" content="Paraphe choisit pour vous la solution de signature électronique la plus adaptée, sans parti pris pour un éditeur, puis l'intègre sur mesure dans vos outils, en respectant eIDAS et le RGPD.">
+<meta property="og:title" content="Paraphe — Intégration de signature électronique">
+<meta property="og:description" content="Intégrez la signature électronique dans vos outils, en quelques jours et non en quelques mois.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"Paraphe","description":"Conseil et intégration de signature électronique, indépendant des éditeurs.","areaServed":"FR","email":"contact@exemple.fr","telephone":"+33000000000"}
+</script>
+</head>
+<body>
+<div class="page">
+
+<!-- En-tête -->
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="#top" class="brand">
+      <svg class="brand-logo" width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><rect width="30" height="30" rx="8" fill="#0B1530"/><path d="M8 19c3-6 5-7 5-4s-1 5 1 3 4-6 5-4-1 4 2 2 2-2 3-1" stroke="#FFFFFF" stroke-width="2" fill="none" stroke-linecap="round"/></svg>
+      <span class="brand-name">Paraphe</span>
+    </a>
+    <nav class="main-nav" aria-label="Navigation principale">
+      <a href="#services">Services</a>
+      <a href="#solutions">Solutions</a>
+      <a href="#methode">Méthode</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <a href="#contact" class="btn btn-header">Prendre RDV</a>
+      <button type="button" class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mobile-nav"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#0B1530" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    </div>
+  </div>
+  <nav id="mobile-nav" class="mobile-nav" aria-label="Navigation principale" hidden>
+    <a href="#services">Services</a>
+    <a href="#solutions">Solutions</a>
+    <a href="#methode">Méthode</a>
+    <a href="#faq">FAQ</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+<!-- Hero -->
+<section id="top" class="container hero">
+  <div class="hero-text">
+    <p class="pill">
+      <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#0B7A55" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg>
+      Intégrateur indépendant des éditeurs</p>
+    <h1>Intégrez la signature électronique dans vos outils, <span class="accent">en quelques jours</span> et non en quelques mois</h1>
+    <p class="hero-lead"><span class="d-only">Nous choisissons pour vous la solution la plus adaptée, sans parti pris pour un éditeur, puis nous l'intégrons sur mesure dans votre logiciel, votre site ou vos outils métier, en respectant eIDAS et le RGPD.</span><span class="m-only">Nous choisissons pour vous la solution la plus adaptée, sans parti pris pour un éditeur, puis nous l'intégrons sur mesure dans vos outils, en respectant eIDAS et le RGPD.</span></p>
+    <div class="hero-ctas">
+      <a href="#contact" class="btn btn-primary">Prendre rendez-vous
+        <svg class="d-only-inline" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a href="#devis" class="btn btn-outline">Demander un devis</a>
+    </div>
+    <p class="hero-note">Conseil neutre · Intégration sur mesure · Conformité eIDAS et RGPD</p>
+  </div>
+  <div class="hero-visual">
+    <!-- Illustration desktop -->
+    <svg class="hero-svg d-only" viewBox="0 0 520 440" aria-hidden="true">
+      <rect x="10" y="10" width="500" height="420" rx="32" fill="#F4F6FB"/>
+      <g fill="#D5DBEA"><circle cx="60" cy="230" r="2"/><circle cx="90" cy="230" r="2"/><circle cx="120" cy="230" r="2"/><circle cx="60" cy="260" r="2"/><circle cx="90" cy="260" r="2"/><circle cx="120" cy="260" r="2"/><circle cx="440" cy="400" r="2"/><circle cx="470" cy="400" r="2"/></g>
+      <rect x="40" y="50" width="220" height="120" rx="16" fill="#0B1530"/>
+      <circle cx="62" cy="74" r="4" fill="#F28B6B"/><circle cx="76" cy="74" r="4" fill="#F2C46B"/><circle cx="90" cy="74" r="4" fill="#6BD3A2"/>
+      <text x="60" y="104" fill="#A9B5FF" font-family="ui-monospace, Menlo, monospace" font-size="14" font-weight="600">POST /envelopes</text>
+      <text x="60" y="126" fill="#C9D1E6" font-family="ui-monospace, Menlo, monospace" font-size="12">template: "contrat"</text>
+      <text x="60" y="146" fill="#C9D1E6" font-family="ui-monospace, Menlo, monospace" font-size="12">signers: 2 · order: on</text>
+      <path d="M150 170 V 250 H 238" stroke="#2F3FD0" stroke-width="2" stroke-dasharray="5 6" fill="none"/>
+      <circle cx="150" cy="170" r="5" fill="#2F3FD0"/>
+      <rect x="238" y="110" width="236" height="286" rx="18" fill="#FFFFFF" stroke="#E2E6EF" stroke-width="1.5"/>
+      <rect x="262" y="138" width="90" height="10" rx="5" fill="#0B1530"/>
+      <rect x="362" y="132" width="90" height="28" rx="14" fill="#E3F4EC"/>
+      <path d="M376 146l5 5 9-10" stroke="#0B6B4A" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="396" y="151" fill="#0B6B4A" font-family="Inter, sans-serif" font-size="12" font-weight="700">Signé</text>
+      <g fill="#E2E6EF"><rect x="262" y="180" width="188" height="8" rx="4"/><rect x="262" y="198" width="170" height="8" rx="4"/><rect x="262" y="216" width="182" height="8" rx="4"/><rect x="262" y="234" width="120" height="8" rx="4"/><rect x="262" y="262" width="176" height="8" rx="4"/><rect x="262" y="280" width="140" height="8" rx="4"/></g>
+      <path d="M270 352c12-28 24-34 22-14s-8 26 5 10 18-32 25-14-6 22 8 9 18-20 28-7 12 7 26-2" stroke="#2F3FD0" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <line x1="262" y1="368" x2="450" y2="368" stroke="#C9D1E6" stroke-width="1.5"/>
+      <rect x="40" y="306" width="178" height="70" rx="16" fill="#FFFFFF" stroke="#E2E6EF" stroke-width="1.5"/>
+      <circle cx="68" cy="341" r="13" fill="#E3F4EC"/>
+      <path d="M62 341l4 4 8-8" stroke="#0B6B4A" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="90" y="336" fill="#0B1530" font-family="ui-monospace, Menlo, monospace" font-size="12" font-weight="700">document.signed</text>
+      <text x="90" y="356" fill="#5B6478" font-family="Inter, sans-serif" font-size="12">webhook → votre outil</text>
+      <path d="M218 341 H 238" stroke="#0B7A55" stroke-width="2" stroke-dasharray="4 5"/>
+    </svg>
+    <!-- Illustration mobile -->
+    <svg class="hero-svg m-only" viewBox="0 0 520 440" aria-hidden="true">
+      <rect x="10" y="10" width="500" height="420" rx="32" fill="#F4F6FB"/>
+      <rect x="40" y="50" width="220" height="120" rx="16" fill="#0B1530"/>
+      <circle cx="62" cy="74" r="4" fill="#F28B6B"/><circle cx="76" cy="74" r="4" fill="#F2C46B"/><circle cx="90" cy="74" r="4" fill="#6BD3A2"/>
+      <text x="60" y="106" fill="#A9B5FF" font-family="ui-monospace, Menlo, monospace" font-size="16" font-weight="600">POST /envelopes</text>
+      <text x="60" y="132" fill="#C9D1E6" font-family="ui-monospace, Menlo, monospace" font-size="14">template: "contrat"</text>
+      <path d="M150 170 V 250 H 238" stroke="#2F3FD0" stroke-width="2.5" stroke-dasharray="5 6" fill="none"/>
+      <rect x="238" y="110" width="236" height="286" rx="18" fill="#FFFFFF" stroke="#E2E6EF" stroke-width="1.5"/>
+      <rect x="262" y="138" width="90" height="10" rx="5" fill="#0B1530"/>
+      <rect x="362" y="132" width="90" height="28" rx="14" fill="#E3F4EC"/>
+      <path d="M376 146l5 5 9-10" stroke="#0B6B4A" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="396" y="152" fill="#0B6B4A" font-family="Inter, sans-serif" font-size="14" font-weight="700">Signé</text>
+      <g fill="#E2E6EF"><rect x="262" y="180" width="188" height="8" rx="4"/><rect x="262" y="198" width="170" height="8" rx="4"/><rect x="262" y="216" width="182" height="8" rx="4"/><rect x="262" y="244" width="140" height="8" rx="4"/></g>
+      <path d="M270 352c12-28 24-34 22-14s-8 26 5 10 18-32 25-14-6 22 8 9 18-20 28-7 12 7 26-2" stroke="#2F3FD0" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <line x1="262" y1="368" x2="450" y2="368" stroke="#C9D1E6" stroke-width="1.5"/>
+      <rect x="40" y="306" width="178" height="70" rx="16" fill="#FFFFFF" stroke="#E2E6EF" stroke-width="1.5"/>
+      <circle cx="68" cy="341" r="13" fill="#E3F4EC"/>
+      <path d="M62 341l4 4 8-8" stroke="#0B6B4A" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="90" y="346" fill="#0B1530" font-family="ui-monospace, Menlo, monospace" font-size="14" font-weight="700">signed</text>
+      <path d="M218 341 H 238" stroke="#0B7A55" stroke-width="2" stroke-dasharray="4 5"/>
+    </svg>
+  </div>
+</section>
+
+<!-- Problème → solution -->
+<section class="band band-soft">
+  <div class="container section-pad-96">
+    <p class="eyebrow">Pourquoi Paraphe</p>
+    <h2 class="h2 h2-narrow">La signature électronique ne devrait pas être un projet à rallonge</h2>
+    <div class="problem-grid">
+      <div class="problem-card">
+        <h3>Ce qui bloque aujourd'hui</h3>
+        <ul class="icon-list">
+          <li><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#A3382A" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M9 9l6 6M15 9l-6 6"/></svg><span>Trop d'offres, difficiles à comparer entre elles</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#A3382A" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M9 9l6 6M15 9l-6 6"/></svg><span>Des coûts facturés par utilisateur qui s'envolent</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#A3382A" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M9 9l6 6M15 9l-6 6"/></svg><span>Des intégrations longues qui mobilisent vos équipes</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#A3382A" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M9 9l6 6M15 9l-6 6"/></svg><span>Des utilisateurs redirigés hors de votre application<span class="d-only"> pour signer</span></span></li>
+        </ul>
+      </div>
+      <div class="problem-card problem-card-dark">
+        <h3>Ce que Paraphe apporte</h3>
+        <ul class="icon-list">
+          <li><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#6BD3A2" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg><span>La bonne solution, choisie pour vous avec un comparatif neutre</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#6BD3A2" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg><span>Un coût maîtrisé, adapté à votre volume réel</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#6BD3A2" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg><span>Une intégration rapide, directement dans votre outil</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#6BD3A2" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg><span>Une conformité garantie : niveau eIDAS adapté, données encadrées</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Services -->
+<section id="services" class="container section-pad-104">
+  <p class="eyebrow">Services</p>
+  <h2 class="h2">Du choix de la solution jusqu'à la production</h2>
+  <p class="section-lead d-only">Un seul interlocuteur pour conseiller, intégrer et maintenir votre signature électronique.</p>
+  <div class="services-grid">
+    <article class="service-card">
+      <div class="service-icon"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#2F3FD0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5"/></svg></div>
+      <div class="service-body">
+        <h3>Audit et choix de la solution</h3>
+        <p><span class="d-only">Comparatif neutre des éditeurs, niveau eIDAS adapté à vos documents, RGPD et hébergement des données.</span><span class="m-only">Comparatif neutre, niveau eIDAS adapté, RGPD et hébergement des données.</span></p>
+      </div>
+    </article>
+    <article class="service-card">
+      <div class="service-icon"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#2F3FD0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 8l-4 4 4 4M16 8l4 4-4 4M13.5 5l-3 14"/></svg></div>
+      <div class="service-body">
+        <h3>Intégration API</h3>
+        <p><span class="d-only">Modèles de documents, génération de PDF, ordre des signataires, webhooks et suivi des statuts.</span><span class="m-only">Modèles, PDF, ordre des signataires, webhooks.</span></p>
+      </div>
+    </article>
+    <article class="service-card">
+      <div class="service-icon"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#2F3FD0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M7 15c1.5-2 2.5 1 4-1s2 1 3 0"/></svg></div>
+      <div class="service-body">
+        <h3>Signature intégrée à votre application</h3>
+        <p><span class="d-only">Vos utilisateurs signent sans quitter votre produit, sur le web comme sur mobile.</span><span class="m-only">Vos utilisateurs signent sans quitter votre produit, web et mobile.</span></p>
+      </div>
+    </article>
+    <article class="service-card">
+      <div class="service-icon"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#2F3FD0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="5" cy="6" r="2"/><circle cx="19" cy="6" r="2"/><circle cx="12" cy="18" r="2"/><path d="M7 6h10M6 8l5 8M18 8l-5 8"/></svg></div>
+      <div class="service-body">
+        <h3>Automatisation no-code</h3>
+        <p><span class="d-only">Zapier, n8n, connexion à votre CRM ou ERP : vos contrats partent et reviennent signés automatiquement.</span><span class="m-only">Zapier, n8n, CRM et ERP connectés à votre signature.</span></p>
+      </div>
+    </article>
+    <article class="service-card">
+      <div class="service-icon"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#2F3FD0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h14l-3-3M20 16H6l3 3"/></svg></div>
+      <div class="service-body">
+        <h3>Migration de solution</h3>
+        <p><span class="d-only">Passage d'un éditeur de signature à un autre, avec reprise des modèles et continuité de service.</span><span class="m-only">D'un éditeur à un autre, avec reprise des modèles.</span></p>
+      </div>
+    </article>
+    <article class="service-card">
+      <div class="service-icon"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#2F3FD0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 13l9 5 9-5"/></svg></div>
+      <div class="service-body">
+        <h3>Marque blanche, maintenance et support</h3>
+        <p><span class="d-only">Signature à vos couleurs, architecture multi-clients pour éditeurs SaaS, puis maintenance et support dans la durée.</span><span class="m-only">Multi-clients pour éditeurs SaaS, maintenance et support dans la durée.</span></p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- Solutions -->
+<section id="solutions" class="band band-soft">
+  <div class="container section-pad-80 center">
+    <p class="eyebrow">Solutions que nous intégrons</p>
+    <h2 class="h2 h2-solutions">Nous travaillons avec plusieurs éditeurs et recommandons celui qui correspond à votre besoin</h2>
+    <div class="logos-grid">
+      <!-- Remplacer le texte par <img src="assets/firma-dev.svg" alt="Firma.dev"> -->
+      <div class="logo-tile logo-tile-partner">Logo Firma.dev
+        <span class="partner-badge">Intégrateur partenaire</span>
+      </div>
+      <div class="logo-tile logo-tile-empty">Logo éditeur</div>
+      <div class="logo-tile logo-tile-empty">Logo éditeur</div>
+      <div class="logo-tile logo-tile-empty">Logo éditeur</div>
+      <div class="logo-tile logo-tile-empty d-only-flex">Logo éditeur</div>
+    </div>
+    <p class="logos-note d-only">Logos affichés dans leurs proportions d'origine, sans modification.</p>
+  </div>
+</section>
+
+<!-- Méthode -->
+<section id="methode" class="container section-pad-104">
+  <p class="eyebrow">Notre méthode</p>
+  <h2 class="h2">Quatre étapes, un interlocuteur</h2>
+  <ol class="steps">
+    <li class="step">
+      <span class="step-dot" aria-hidden="true"></span>
+      <span class="step-num">Étape 01</span>
+      <h3>Appel découverte</h3>
+      <p><span class="d-only">30 minutes pour comprendre vos documents, vos volumes et votre environnement technique.</span><span class="m-only">30 minutes pour comprendre vos documents, volumes et outils.</span></p>
+    </li>
+    <li class="step">
+      <span class="step-dot" aria-hidden="true"></span>
+      <span class="step-num">Étape 02</span>
+      <h3>Audit, choix et devis</h3>
+      <p><span class="d-only">Comparatif des solutions, recommandation argumentée et devis d'intégration détaillé.</span><span class="m-only">Comparatif, recommandation argumentée et devis détaillé.</span></p>
+    </li>
+    <li class="step">
+      <span class="step-dot" aria-hidden="true"></span>
+      <span class="step-num">Étape 03</span>
+      <h3>Intégration et tests</h3>
+      <p><span class="d-only">Développement dans votre outil, recette avec vos équipes sur des cas réels.</span><span class="m-only">Développement dans votre outil et recette sur des cas réels.</span></p>
+    </li>
+    <li class="step step-final">
+      <span class="step-dot" aria-hidden="true"></span>
+      <span class="step-num">Étape 04</span>
+      <h3>Mise en production et suivi</h3>
+      <p><span class="d-only">Lancement accompagné, surveillance, maintenance et évolutions.</span><span class="m-only">Lancement accompagné, maintenance et évolutions.</span></p>
+    </li>
+  </ol>
+</section>
+
+<!-- Cas d'usage -->
+<section class="band band-dark usecases">
+  <div class="container usecases-inner">
+    <div class="usecases-head">
+      <p class="eyebrow eyebrow-light">Cas d'usage</p>
+      <h2 class="h2 h2-light">Pensé pour votre secteur</h2>
+    </div>
+    <div class="sector-tabs" role="tablist" aria-label="Secteurs"></div>
+    <div class="sector-panel" role="tabpanel" id="sector-panel">
+      <div class="sector-copy">
+        <h3 id="sector-title"></h3>
+        <p id="sector-text"></p>
+      </div>
+      <ul class="sector-examples" id="sector-examples"></ul>
+    </div>
+  </div>
+</section>
+
+<!-- Références -->
+<section class="container references-wrap">
+  <div class="references">
+    <p class="references-title">Références</p>
+    <p class="references-text">Emplacement réservé à vos premiers projets clients, à compléter avec leur accord.</p>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="container faq">
+  <p class="eyebrow faq-center">FAQ</p>
+  <h2 class="h2 faq-title">Questions fréquentes</h2>
+  <div class="faq-list">
+    <details open>
+      <summary>La signature électronique a-t-elle une valeur légale ?<span aria-hidden="true">+</span></summary>
+      <p><span class="d-only">Oui. En France et dans l'Union européenne, elle est reconnue par le règlement eIDAS et par le Code civil (articles 1366 et 1367). Sa force probante dépend du niveau de signature choisi et des preuves conservées : identité du signataire, horodatage, intégrité du document.</span><span class="m-only">Oui. En France et dans l'UE, elle est reconnue par le règlement eIDAS et le Code civil (articles 1366 et 1367). Sa force probante dépend du niveau choisi et des preuves conservées.</span></p>
+    </details>
+    <details>
+      <summary><span class="d-only">Quelle différence entre signature simple, avancée et qualifiée ?</span><span class="m-only">Simple, avancée ou qualifiée ?</span><span aria-hidden="true">+</span></summary>
+      <p><span class="d-only">La signature simple convient à la plupart des contrats commerciaux courants. L'avancée identifie le signataire de façon plus fiable et sert souvent aux contrats RH, immobiliers ou financiers. La qualifiée, avec vérification d'identité renforcée, est présumée fiable et équivaut à une signature manuscrite. Nous vous aidons à choisir le niveau adapté à chaque document.</span><span class="m-only">La simple suffit pour la plupart des contrats courants, l'avancée identifie plus fiablement le signataire, la qualifiée équivaut à une signature manuscrite. Nous choisissons le niveau adapté à chaque document.</span></p>
+    </details>
+    <details>
+      <summary><span class="d-only">Comment choisir sa solution de signature ?</span><span class="m-only">Comment choisir sa solution ?</span><span aria-hidden="true">+</span></summary>
+      <p><span class="d-only">Nous partons de vos documents, de vos volumes, de votre budget, du niveau de conformité attendu et de votre technique en place. Nous comparons les éditeurs sans parti pris et vous recommandons celui qui vous convient.</span><span class="m-only">Selon vos documents, volumes, budget, niveau de conformité et technique en place. Nous comparons les éditeurs sans parti pris.</span></p>
+    </details>
+    <details>
+      <summary>Combien de temps prend une intégration ?<span aria-hidden="true">+</span></summary>
+      <p><span class="d-only">Une intégration simple (modèles, envoi, webhooks) peut être opérationnelle en quelques jours. Une signature intégrée à votre application ou une migration demande davantage. Le calendrier précis figure dans le devis, après l'audit.</span><span class="m-only">Quelques jours pour une intégration simple, davantage pour une signature intégrée ou une migration. Le calendrier figure dans le devis.</span></p>
+    </details>
+    <details>
+      <summary><span class="d-only">Que coûte la signature, comparée à l'intégration ?</span><span class="m-only">Coût de la signature ou de l'intégration ?</span><span aria-hidden="true">+</span></summary>
+      <p><span class="d-only">Il y a deux coûts distincts : l'abonnement ou le prix par signature facturé par l'éditeur, et l'intégration, réalisée une fois par Paraphe. Nous cherchons le modèle de facturation le plus adapté à votre volume pour éviter les coûts par utilisateur qui s'envolent. Tout est sur devis.</span><span class="m-only">L'éditeur facture l'abonnement ou les signatures ; Paraphe facture l'intégration, une fois. Nous visons le modèle le plus adapté à votre volume. Tout est sur devis.</span></p>
+    </details>
+    <details>
+      <summary>Où sont mes données ? Et le RGPD ?<span aria-hidden="true">+</span></summary>
+      <p><span class="d-only">Le lieu d'hébergement, la durée de conservation des preuves et les sous-traitants de l'éditeur font partie de nos critères de choix. L'intégration limite les données transmises au strict nécessaire.</span><span class="m-only">Hébergement, conservation des preuves et sous-traitants font partie de nos critères. Seules les données nécessaires sont transmises.</span></p>
+    </details>
+    <details>
+      <summary>Assurez-vous la maintenance ?<span aria-hidden="true">+</span></summary>
+      <p><span class="d-only">Oui : surveillance des webhooks, suivi des évolutions de l'API de l'éditeur, mise à jour de vos modèles et support.</span><span class="m-only">Oui : surveillance, évolutions de l'API de l'éditeur, mise à jour des modèles et support.</span></p>
+    </details>
+    <details>
+      <summary>Faut-il des développeurs en interne ?<span aria-hidden="true">+</span></summary>
+      <p><span class="d-only">Non. Nous pouvons tout prendre en charge, ou travailler avec votre équipe technique si vous en avez une : documentation, revue de code et transfert de compétences.</span><span class="m-only">Non. Nous prenons tout en charge, ou travaillons avec votre équipe technique si vous en avez une.</span></p>
+    </details>
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact" class="band band-soft band-contact">
+  <div class="container contact-inner">
+    <!-- Remplacer VOTRE_ID_FORMSPREE par l'identifiant de votre formulaire Formspree -->
+    <form id="devis" class="quote-form" aria-label="Demande de devis" action="https://formspree.io/f/VOTRE_ID_FORMSPREE" method="POST">
+      <h2>Demander un devis</h2>
+      <p class="form-intro d-only">Réponse sous [DÉLAI DE RÉPONSE]. Tous nos projets sont sur devis.</p>
+      <div class="form-grid">
+        <label class="field">Nom<input type="text" name="nom" autocomplete="name" required></label>
+        <label class="field">Société<input type="text" name="societe" autocomplete="organization"></label>
+        <label class="field">Email<input type="email" name="email" autocomplete="email" required></label>
+        <label class="field">Téléphone<input type="tel" name="telephone" autocomplete="tel"></label>
+        <label class="field">Type de besoin<select name="besoin"><option value="">Choisir…</option><option>Audit et choix de la solution</option><option>Intégration API</option><option>Signature intégrée à mon application</option><option>Automatisation no-code</option><option>Migration de solution</option><option>Marque blanche / éditeur SaaS</option><option>Autre</option></select></label>
+        <label class="field field-volume">Volume estimé de documents par mois<select name="volume"><option value="">Choisir…</option><option>Moins de 50</option><option>50 à 500</option><option>500 à 5 000</option><option>Plus de 5 000</option><option>Je ne sais pas encore</option></select></label>
+        <label class="field field-full field-solution">Solution déjà utilisée ou envisagée<input type="text" name="solution" placeholder="Ex. : aucune, Yousign, DocuSign…"></label>
+        <label class="field field-full field-message">Message<textarea name="message" rows="4"></textarea></label>
+      </div>
+      <label class="consent"><input type="checkbox" name="consentement" required><span>J'accepte que mes données soient utilisées pour traiter ma demande et être recontacté(e). Voir la <a href="mentions-legales.html#confidentialite">politique de confidentialité</a>.</span></label>
+      <button type="submit" class="btn btn-primary btn-submit">Envoyer ma demande</button>
+      <p class="form-status" role="status" aria-live="polite"></p>
+    </form>
+    <aside class="contact-aside">
+      <div class="call-card">
+        <svg class="d-only" width="40" height="40" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#A9B5FF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>
+        <h3>Réservez un appel de 30 min</h3>
+        <p><span class="d-only">Un premier échange sans engagement pour cadrer votre besoin.</span><span class="m-only">Un premier échange sans engagement.</span></p>
+        <!-- Remplacer par votre lien Calendly ou Cal.com -->
+        <a href="https://calendly.com/VOTRE-LIEN" target="_blank" rel="noopener" class="btn btn-white">Choisir un créneau</a>
+      </div>
+      <div class="direct-card">
+        <h3 class="d-only">Nous écrire ou nous appeler</h3>
+        <a href="mailto:contact@exemple.fr" class="direct-link"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#2F3FD0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>[EMAIL]</a>
+        <a href="tel:+33000000000" class="direct-link"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#2F3FD0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2"/></svg>[TÉLÉPHONE]</a>
+      </div>
+    </aside>
+  </div>
+</section>
+</main>
+
+<!-- Pied de page -->
+<footer class="site-footer">
+  <div class="container footer-top">
+    <div class="footer-brand">
+      <span class="brand-name brand-name-light">Paraphe</span>
+      <p>Conseil et intégration de signature électronique, indépendant des éditeurs.</p>
+    </div>
+    <nav class="footer-nav" aria-label="Liens du pied de page">
+      <a href="#services">Services</a>
+      <a href="#solutions">Solutions</a>
+      <a href="#methode">Méthode</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Contact</a>
+      <a href="mentions-legales.html" class="m-only-block footer-legal-link">Mentions légales</a>
+    </nav>
+  </div>
+  <div class="container footer-bottom">
+    <span>© <span class="js-year">2026</span> Paraphe. Tous droits réservés.</span>
+    <span class="footer-legal d-only-flex"><a href="mentions-legales.html">Mentions légales</a><a href="mentions-legales.html#confidentialite">Politique de confidentialité</a></span>
+  </div>
+</footer>
+
+</div>
+<script src="main.js"></script>
+</body>
+</html>
