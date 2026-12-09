@@ -64,12 +64,13 @@ section[id], form[id] { scroll-margin-top: 16px; }
 .header-inner { padding-top: 18px; padding-bottom: 18px; display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap; }
 .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--navy); }
 .brand:hover { color: var(--navy); }
+.brand-logo { flex: none; }
 .brand-name { font-family: var(--font-title); font-weight: 800; font-size: 22px; letter-spacing: -0.02em; }
 .main-nav { display: flex; gap: 32px; flex-wrap: wrap; font-weight: 500; font-size: 15px; }
 .main-nav a { color: var(--navy); text-decoration: none; }
 .main-nav a:hover { color: var(--accent); }
 .header-actions { display: flex; gap: 8px; align-items: center; }
-.btn-header { background: var(--accent); color: #FFFFFF; font-size: 15px; padding: 12px 20px; border-radius: 10px; min-height: 44px; }
+.btn-header { white-space: nowrap; background: var(--accent); color: #FFFFFF; font-size: 15px; padding: 12px 20px; border-radius: 10px; min-height: 44px; }
 .btn-header:hover { color: #FFFFFF; background: var(--accent-hover); }
 .menu-toggle { display: none; width: 44px; height: 44px; border: 1px solid var(--line); border-radius: 10px; background: #FFFFFF; align-items: center; justify-content: center; cursor: pointer; padding: 0; }
 .mobile-nav { display: none; }
