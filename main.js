@@ -106,36 +106,6 @@
     else if (mobileQuery.addListener) mobileQuery.addListener(onChange);
   }
 
-  /* ---------- Formulaire de devis (Formspree) ---------- */
-  var form = document.getElementById('devis');
-  if (form) {
-    var status = form.querySelector('.form-status');
-    form.addEventListener('submit', function (e) {
-      e.preventDefault();
-      if (form.action.indexOf('VOTRE_ID_FORMSPREE') !== -1) {
-        status.className = 'form-status is-error';
-        status.textContent = "Formulaire non configuré : remplacez VOTRE_ID_FORMSPREE dans index.html.";
-        return;
-      }
-      var btn = form.querySelector('button[type="submit"]');
-      btn.disabled = true;
-      status.className = 'form-status';
-      status.textContent = 'Envoi en cours…';
-      fetch(form.action, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } })
-        .then(function (r) {
-          if (!r.ok) throw new Error('HTTP ' + r.status);
-          form.reset();
-          status.className = 'form-status is-ok';
-          status.textContent = 'Merci ! Votre demande a bien été envoyée. Nous vous recontactons rapidement.';
-        })
-        .catch(function () {
-          status.className = 'form-status is-error';
-          status.textContent = "L'envoi a échoué. Écrivez-nous directement par email.";
-        })
-        .then(function () { btn.disabled = false; });
-    });
-  }
-
   /* ---------- Année du copyright ---------- */
   var year = document.querySelector('.js-year');
   if (year) year.textContent = String(new Date().getFullYear());
