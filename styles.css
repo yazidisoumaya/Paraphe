@@ -4,6 +4,44 @@
    Mobile  : valeurs de la maquette 375 px (≤ 767 px)
    ========================================================================== */
 
+/* Polices hébergées avec le site (Inter et Manrope, licence SIL OFL 1.1, voir assets/fonts/) */
+/* Inter latin-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400 600;
+  font-display: swap;
+  src: url(assets/fonts/inter-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* Inter latin */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400 600;
+  font-display: swap;
+  src: url(assets/fonts/inter-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* Manrope latin-ext */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 500 800;
+  font-display: swap;
+  src: url(assets/fonts/manrope-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* Manrope latin */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 500 800;
+  font-display: swap;
+  src: url(assets/fonts/manrope-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
 :root {
   --accent: #2F3FD0;
   --accent-hover: #1F2BA0;
@@ -154,12 +192,6 @@ a.logo-tile:hover { border-color: var(--accent); }
 .sector-examples li { display: flex; gap: 12px; align-items: center; background: var(--navy); border-radius: 12px; padding: 14px 18px; color: #E6EAF5; font-size: 15px; }
 .sector-examples svg { flex: none; width: 20px; height: 20px; }
 
-/* ---------- Références ---------- */
-.references-wrap { padding-top: 88px; }
-.references { border: 2px dashed #C9D1E6; border-radius: 20px; padding: 40px; text-align: center; color: var(--muted); }
-.references-title { margin: 0; font-family: var(--font-title); font-weight: 700; font-size: 20px; color: var(--navy); }
-.references-text { margin: 8px 0 0; font-size: 15px; }
-
 /* ---------- FAQ ---------- */
 .faq { max-width: 880px; padding-top: 104px; padding-bottom: 104px; }
 .faq-center { text-align: center; }
@@ -172,15 +204,14 @@ a.logo-tile:hover { border-color: var(--accent); }
 .faq-list details p { margin: 12px 0 0; font-size: 16px; }
 
 /* ---------- Contact ---------- */
-.contact-inner { padding-top: 96px; padding-bottom: 96px; display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 32px; align-items: stretch; }
+.contact-inner { padding-top: 96px; padding-bottom: 96px; }
 .band-contact { border-bottom: 0; }
-.call-card { background: var(--navy); border-radius: 22px; padding: 36px; color: #C9D1E6; }
+.call-card { max-width: 760px; margin: 0 auto; background: var(--navy); border-radius: 22px; padding: 44px 36px; color: #C9D1E6; text-align: center; }
 .call-card h3 { margin: 16px 0 0; font-family: var(--font-title); font-size: 24px; font-weight: 800; color: #FFFFFF; }
 .call-card p { margin: 10px 0 24px; font-size: 15px; }
-.direct-card { background: #FFFFFF; border: 1px solid var(--line); border-radius: 22px; padding: 32px; display: flex; flex-direction: column; gap: 16px; }
-.direct-card h3 { margin: 0; font-family: var(--font-title); font-size: 18px; font-weight: 700; color: var(--navy); }
-.direct-link { display: flex; gap: 12px; align-items: center; text-decoration: none; color: var(--navy); font-weight: 600; min-height: 44px; }
-.direct-link svg { flex: none; }
+.call-ctas { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
+.btn-outline-light { background: transparent; color: #FFFFFF; border: 1px solid #A9B5FF; min-height: 52px; padding: 0 24px; font-weight: 700; }
+.btn-outline-light:hover { color: #FFFFFF; background: rgba(255, 255, 255, 0.08); }
 
 /* ---------- Pied de page ---------- */
 .site-footer { background: var(--navy); color: #C9D1E6; }
@@ -294,12 +325,6 @@ a.logo-tile:hover { border-color: var(--accent); }
   .sector-examples { gap: 8px; }
   .sector-examples li { gap: 10px; border-radius: 10px; padding: 12px 14px; font-size: 14px; }
 
-  /* Références */
-  .references-wrap { padding-top: 48px; }
-  .references { border-radius: 16px; padding: 28px 20px; }
-  .references-title { font-size: 18px; }
-  .references-text { margin: 6px 0 0; font-size: 14px; }
-
   /* FAQ */
   .faq { padding-top: 56px; padding-bottom: 56px; }
   .faq-center { text-align: left; }
@@ -309,13 +334,13 @@ a.logo-tile:hover { border-color: var(--accent); }
   .faq-list summary > span[aria-hidden] { font-size: 22px; }
   .faq-list details p { margin: 8px 0 0; font-size: 15px; }
 
-  /* Contact : appel puis coordonnées */
-  .contact-inner { padding-top: 48px; padding-bottom: 48px; display: flex; flex-direction: column; gap: 0; align-items: stretch; }
-  .call-card { border-radius: 18px; padding: 24px; }
+  /* Contact */
+  .contact-inner { padding-top: 48px; padding-bottom: 48px; }
+  .call-card { border-radius: 18px; padding: 24px; text-align: left; }
   .call-card h3 { margin: 0; font-size: 22px; }
   .call-card p { margin: 8px 0 18px; }
-  .call-card .btn-white { display: flex; width: 100%; }
-  .direct-card { margin-top: 16px; background: none; border: 0; border-radius: 0; padding: 0; gap: 4px; }
+  .call-ctas { flex-direction: column; }
+  .call-ctas .btn { display: flex; width: 100%; }
 
   /* Pied de page */
   .site-footer { font-size: 14px; }
