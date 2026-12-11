@@ -1,10 +1,17 @@
-# Configuration de Static Web Server (runtime « Static » de Clever Cloud).
-# À charger avec : clever env set SERVER_CONFIG_FILE sws.toml
+# Configuration de Static Web Server (runtime « Static » de Clever Cloud), qui sert le dossier out/.
+# Chargée via la variable d'environnement SERVER_CONFIG_FILE=sws.toml (voir README).
 
 [general]
+# Page générée par app/not-found.tsx ; chemin relatif au dossier servi.
 page404 = "404.html"
 
 [advanced]
+
+# Fichiers de Next.js dont le nom contient une empreinte : ils ne changent jamais
+[[advanced.headers]]
+source = "/_next/static/**"
+status = [200, 206, 304]
+headers = { Cache-Control = "public, max-age=31536000, immutable" }
 
 # Polices et logos : changent rarement
 [[advanced.headers]]
@@ -12,9 +19,9 @@ source = "/assets/**"
 status = [200, 206, 304]
 headers = { Cache-Control = "public, max-age=2592000, stale-while-revalidate=86400" }
 
-# Pages HTML : toujours revalidées pour voir les mises à jour tout de suite
+# Pages HTML et données de navigation de Next.js : toujours revalidées après un déploiement
 [[advanced.headers]]
-source = "**/*.html"
+source = "**/*.{html,txt}"
 headers = { Cache-Control = "no-cache" }
 
 # En-têtes de sécurité sur toutes les réponses

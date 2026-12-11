@@ -1,0 +1,14 @@
+.notfound { max-width: 640px; padding-top: 120px; padding-bottom: 140px; text-align: center; }
+.notfound .code { margin: 0; font-family: var(--font-title); font-weight: 800; font-size: 72px; line-height: 1; color: var(--accent); }
+.notfound h1 { margin: 16px 0 0; font-family: var(--font-title); font-weight: 800; font-size: 32px; line-height: 1.2; color: var(--navy); }
+.notfound p { margin: 12px 0 32px; font-size: 17px; }
+.ctas { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
+.btnOutlineDark { border: 1px solid var(--line); color: var(--navy); min-height: 52px; padding: 0 24px; }
+.btnOutlineDark:hover { color: var(--navy); background: var(--soft); }
+@media (max-width: 767px) {
+  .notfound { padding-top: 64px; padding-bottom: 80px; }
+  .notfound .code { font-size: 56px; }
+  .notfound h1 { font-size: 26px; }
+  .ctas { flex-direction: column; }
+  .ctas :global(.btn) { width: 100%; }
+}
