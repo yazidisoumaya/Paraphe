@@ -10,13 +10,11 @@ page404 = "404.html"
 # Fichiers de Next.js dont le nom contient une empreinte : ils ne changent jamais
 [[advanced.headers]]
 source = "/_next/static/**"
-status = [200, 206, 304]
 headers = { Cache-Control = "public, max-age=31536000, immutable" }
 
 # Polices et logos : changent rarement
 [[advanced.headers]]
 source = "/assets/**"
-status = [200, 206, 304]
 headers = { Cache-Control = "public, max-age=2592000, stale-while-revalidate=86400" }
 
 # Pages HTML et données de navigation de Next.js : toujours revalidées après un déploiement

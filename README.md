@@ -84,7 +84,7 @@ Affichés sans modification :
 
 ## Domaine
 
-`paraphe.tech` et `www.paraphe.tech` pointent tous deux vers l'application, comme pour arsheo.com. L'adresse canonique est **`https://paraphe.tech/`** (`SITE_URL` dans `lib/site.ts`).
+Comme pour arsheo.com, seul `www.paraphe.tech` pointe vers l'application (CNAME `domain.par.clever-cloud.com.`). `paraphe.tech` reste chez Squarespace, qui le redirige vers `www`. L'adresse canonique est donc **`https://www.paraphe.tech/`** (`SITE_URL` dans `lib/site.ts`).
 
 ## Mettre en ligne sur Clever Cloud
 
@@ -92,16 +92,15 @@ Runtime **Static** : Clever Cloud lance le build, puis sert `out/` avec Static W
 
 Première fois :
 ```bash
-clever create --type static --org "Arsheo" --region par paraphe-website
+clever create --type static --org user_6d5a7b4b-a6eb-48ce-9491-7134351cc65f --region par paraphe-website
 clever env set CC_NODE_VERSION 26.15.0        # Clever Cloud supprime .nvmrc au déploiement
 clever env set CC_BUILD_COMMAND "npm ci && npm run build"
 clever env set CC_WEBROOT /out
 clever env set SERVER_CONFIG_FILE sws.toml
-clever domain add paraphe.tech
 clever domain add www.paraphe.tech
 clever deploy
 ```
-Puis, chez le registrar de `paraphe.tech`, créez les enregistrements DNS indiqués par `clever domain diag`.
+Puis, chez Squarespace : un CNAME `www` vers `domain.par.clever-cloud.com.` et une redirection de `paraphe.tech` vers `https://www.paraphe.tech`. Vérifier avec `clever domain diag`.
 
 Mises à jour : `npm run check`, commit, puis `clever deploy` (déploie le dernier commit de la branche). Suivre le build : `clever logs`.
 

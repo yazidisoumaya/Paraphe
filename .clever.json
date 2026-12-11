@@ -1,0 +1,12 @@
+{
+  "apps": [
+    {
+      "app_id": "app_007640a6-d026-42c7-995c-fd3881bba1cd",
+      "org_id": "user_6d5a7b4b-a6eb-48ce-9491-7134351cc65f",
+      "deploy_url": "https://push-n3-par-clevercloud-customers.services.clever-cloud.com/app_007640a6-d026-42c7-995c-fd3881bba1cd.git",
+      "git_ssh_url": "git+ssh://git@push-n3-par-clevercloud-customers.services.clever-cloud.com/app_007640a6-d026-42c7-995c-fd3881bba1cd.git",
+      "name": "paraphe-website",
+      "alias": "paraphe-website"
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 /** Adresse canonique du site, sans barre finale. Utilisée pour les URL absolues (SEO, partage). */
-export const SITE_URL = "https://paraphe.tech";
+export const SITE_URL = "https://www.paraphe.tech";
 
 export const SITE_NAME = "Paraphe";
 
